@@ -10,8 +10,8 @@ agent_options:
   path: ../lib/agent-options.yml
 controls:
   enable_disk_encryption: true
-  macos_settings:
-    custom_settings:
+  apple_settings:
+    profiles:
       - path: ../lib/passcode-settings-ddm.json
   scripts:
     - path: ../lib/collect-fleetd-logs.sh
